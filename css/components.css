@@ -1,0 +1,28 @@
+ .brand { display: inline-flex; flex-shrink: 0; }
+.brand img { width: 168px; display: block; }
+.nav-list { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; padding: 0; margin: 0; }
+.nav-list li { margin: 0; }
+.nav-list a { display: block; padding: 9px 12px; color: var(--text); text-decoration: none; border-radius: 8px; font-size: .92rem; }
+.nav-list a[aria-current="page"] { background: var(--panel); color: var(--accent); font-weight: bold; }
+.mobile-nav summary { cursor: pointer; list-style: none; border: 1px solid var(--line); border-radius: 8px; padding: 9px 12px; color: var(--accent); font-weight: bold; }
+.mobile-nav summary::-webkit-details-marker { display: none; }
+.mobile-nav .nav-list { flex-direction: column; background: var(--panel); padding: 10px; border: 1px solid var(--line); border-radius: 12px; box-shadow: 0 12px 25px #0006; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 24px; min-width: 0; }
+.service-card, .case-card { border-top: 3px solid var(--accent); }
+.card p:last-child { margin-bottom: 0; }
+.card p, .card li { overflow-wrap: anywhere; }
+.button, button { display: inline-flex; justify-content: center; align-items: center; background: var(--accent); color: var(--bg); font: bold .94rem Arial,sans-serif; padding: 13px 18px; border: 1px solid transparent; border-radius: 10px; text-decoration: none; cursor: pointer; min-height: 44px; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+input, textarea, select { font: inherit; width: 100%; min-width: 0; padding: 11px 12px; color: var(--text); background: var(--bg); border: 1px solid #64748B; border-radius: 8px; }
+textarea { resize: vertical; }
+label { font-weight: bold; }
+input:invalid:not(:placeholder-shown), textarea:invalid:not(:placeholder-shown) { border-color: var(--error); }
+.field-error { display: none; color: var(--error); font-size: .85rem; margin-top: 5px; }
+input:invalid:not(:placeholder-shown) + .field-error, textarea:invalid:not(:placeholder-shown) + .field-error { display: block; }
+table { border-collapse: collapse; width: 100%; table-layout: fixed; margin-bottom: 20px; background: var(--panel); }
+caption { text-align: left; font-weight: bold; margin-bottom: 8px; }
+th, td { padding: 12px; border: 1px solid #64748B; text-align: left; overflow-wrap: anywhere; }
+thead th { color: var(--accent); }
+.site-footer { color: var(--muted); font-size: .875rem; }
+.site-footer p { margin: 0; }
+@media (max-width: 680px) { .brand img { width: 142px; } .card { padding: 18px; } th, td { padding: 8px; } }

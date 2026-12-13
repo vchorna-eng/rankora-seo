@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html"><img src="images/logo.svg" alt="Rankora — SEO-агентство" width="224" height="52"></a>
-      <nav aria-label="Основна навігація">
+      <nav class="desktop-nav" aria-label="Основна навігація">
         <ul class="nav-list">
         <li><a href="index.html">Головна</a></li>
         <li><a href="services.html">Послуги</a></li>
@@ -21,6 +21,17 @@
         <li><a href="contacts.html">Контакти</a></li>
         </ul>
       </nav>
+      <details class="mobile-nav"><summary>☰ Меню</summary>
+        <nav aria-label="Мобільна навігація">
+        <ul class="nav-list">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="services.html">Послуги</a></li>
+        <li><a href="cases.html" aria-current="page">Кейси</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+      </nav>
+      </details>
     </div>
   </header>
   <main class="container" id="main-content">
@@ -29,9 +40,11 @@
       <h1>Кейси просування</h1>
       <p>Усі наведені приклади умовні. Показники ілюструють можливі сценарії, а не результати реальних клієнтів.</p>
       <h2>Демонстраційні кейси</h2>
+      <div class="case-grid">
       <article class="card case-card" data-category="seo"><h3>Інтернет-магазин товарів для дому</h3><p><strong>Напрям:</strong> SEO-просування.</p><p>Завдання: оптимізувати структуру категорій та метадані. Умовна метрика: +35% органічного трафіку за 6 місяців.</p></article>
       <article class="card case-card" data-category="links"><h3>Освітній онлайн-сервіс</h3><p><strong>Напрям:</strong> Link Building.</p><p>Завдання: отримати релевантні зовнішні посилання. Умовна метрика: 24 нові тематичні донори за 3 місяці.</p></article>
       <article class="card case-card" data-category="audit"><h3>Сайт локальних послуг</h3><p><strong>Напрям:</strong> технічний аудит.</p><p>Завдання: усунути помилки індексації та внутрішніх посилань. Умовна метрика: 90% виявлених проблем виправлено.</p></article>
+      </div>
       <p><a class="button" href="contacts.html#request">Обговорити ваш проєкт</a></p>
     </section>
   </main>

@@ -12,7 +12,7 @@
   <header class="site-header">
     <div class="container">
       <a class="brand" href="index.html"><img src="images/logo.svg" alt="Rankora — SEO-агентство" width="224" height="52"></a>
-      <nav aria-label="Основна навігація">
+      <nav class="desktop-nav" aria-label="Основна навігація">
         <ul class="nav-list">
         <li><a href="index.html">Головна</a></li>
         <li><a href="services.html">Послуги</a></li>
@@ -21,22 +21,35 @@
         <li><a href="contacts.html" aria-current="page">Контакти</a></li>
         </ul>
       </nav>
+      <details class="mobile-nav"><summary>☰ Меню</summary>
+        <nav aria-label="Мобільна навігація">
+        <ul class="nav-list">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="services.html">Послуги</a></li>
+        <li><a href="cases.html">Кейси</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+        </ul>
+      </nav>
+      </details>
     </div>
   </header>
   <main class="container" id="main-content">
     <section><p class="eyebrow">ПОЧНІМО СПІВПРАЦЮ</p><h1>Контакти</h1><p>Розкажіть про ваш сайт і бажаний результат. Це демонстраційний інтерфейс: дані не передаються агентству та не зберігаються.</p><p>Умовна електронна адреса: contact@rankora.example</p></section>
+    <div class="contact-grid">
     <section class="card" id="request"><h2>Заявка на консультацію</h2>
       <form id="contact-form" action="contacts.html#request" method="get">
-        <p><label for="client-name">Ім’я</label><br><input id="client-name" type="text" placeholder="Ваше ім’я" autocomplete="off"></p>
-        <p><label for="client-email">Електронна пошта</label><br><input id="client-email" type="email" placeholder="name@example.com" autocomplete="off"></p>
-        <p><label for="client-message">Повідомлення</label><br><textarea id="client-message" rows="4" placeholder="Розкажіть про ваш проєкт"></textarea></p>
-        <p><button type="button">Надіслати заявку (демо)</button></p>
-        <p class="muted">Форма демонструє структуру полів. Надсилання не реалізовано.</p>
+        <p><label for="client-name">Ім’я</label><br><input id="client-name" type="text" required minlength="3" aria-describedby="name-error" placeholder="Ваше ім’я" autocomplete="off"><span class="field-error" id="name-error">Вкажіть ім’я (щонайменше 3 символи).</span></p>
+        <p><label for="client-email">Електронна пошта</label><br><input id="client-email" type="email" required aria-describedby="email-error" placeholder="name@example.com" autocomplete="off"><span class="field-error" id="email-error">Введіть коректну електронну пошту.</span></p>
+        <p><label for="client-message">Повідомлення</label><br><textarea id="client-message" rows="4" required minlength="10" aria-describedby="message-error" placeholder="Розкажіть про ваш проєкт"></textarea><span class="field-error" id="message-error">Введіть повідомлення (щонайменше 10 символів).</span></p>
+        <p><button type="submit">Перевірити заявку</button></p>
+        <p class="muted">Перевірка виконується браузером. Дані не надсилаються: поля не мають атрибутів name.</p>
       </form>
     </section>
     <section class="card" id="calculator"><h2>Попередня оцінка бюджету</h2><p>Оберіть напрям та обсяг робіт. Автоматичний розрахунок поки не підключено.</p>
       <form id="budget-form" action="contacts.html#calculator" method="get"><p><label for="service">Послуга</label><br><select id="service"><option value="seo">SEO-просування</option><option value="links">Link Building</option><option value="audit">Технічний аудит</option><option value="content">Контент-маркетинг</option></select></p><p><label for="scope">Обсяг робіт</label><br><select id="scope"><option value="basic">Базовий</option><option value="standard">Стандартний</option><option value="advanced">Розширений</option></select></p><p><button type="button" disabled>Розрахувати</button></p></form>
     </section>
+    </div>
   </main>
   <footer class="site-footer">
     <div class="container">
