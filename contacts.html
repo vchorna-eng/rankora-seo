@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Демонстраційна форма консультації та оцінки бюджету.">
+  <title>Контакти | Rankora</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><img src="images/logo.svg" alt="Rankora — SEO-агентство" width="224" height="52"></a>
+      <nav aria-label="Основна навігація">
+        <ul class="nav-list">
+        <li><a href="index.html">Головна</a></li>
+        <li><a href="services.html">Послуги</a></li>
+        <li><a href="cases.html">Кейси</a></li>
+        <li><a href="about.html">Про нас</a></li>
+        <li><a href="contacts.html" aria-current="page">Контакти</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main class="container" id="main-content">
+    <section><p class="eyebrow">ПОЧНІМО СПІВПРАЦЮ</p><h1>Контакти</h1><p>Розкажіть про ваш сайт і бажаний результат. Це демонстраційний інтерфейс: дані не передаються агентству та не зберігаються.</p><p>Умовна електронна адреса: contact@rankora.example</p></section>
+    <section class="card" id="request"><h2>Заявка на консультацію</h2>
+      <form id="contact-form" action="contacts.html#request" method="get">
+        <p><label for="client-name">Ім’я</label><br><input id="client-name" type="text" placeholder="Ваше ім’я" autocomplete="off"></p>
+        <p><label for="client-email">Електронна пошта</label><br><input id="client-email" type="email" placeholder="name@example.com" autocomplete="off"></p>
+        <p><label for="client-message">Повідомлення</label><br><textarea id="client-message" rows="4" placeholder="Розкажіть про ваш проєкт"></textarea></p>
+        <p><button type="button">Надіслати заявку (демо)</button></p>
+        <p class="muted">Форма демонструє структуру полів. Надсилання не реалізовано.</p>
+      </form>
+    </section>
+    <section class="card" id="calculator"><h2>Попередня оцінка бюджету</h2><p>Оберіть напрям та обсяг робіт. Автоматичний розрахунок поки не підключено.</p>
+      <form id="budget-form" action="contacts.html#calculator" method="get"><p><label for="service">Послуга</label><br><select id="service"><option value="seo">SEO-просування</option><option value="links">Link Building</option><option value="audit">Технічний аудит</option><option value="content">Контент-маркетинг</option></select></p><p><label for="scope">Обсяг робіт</label><br><select id="scope"><option value="basic">Базовий</option><option value="standard">Стандартний</option><option value="advanced">Розширений</option></select></p><p><button type="button" disabled>Розрахувати</button></p></form>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 Rankora — SEO &amp; Digital Marketing Agency.</p>
+      <p>Навчальний вебпроєкт · <a href="contacts.html">Контакти</a></p>
+    </div>
+  </footer>
+</body>
+</html>
