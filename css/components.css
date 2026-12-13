@@ -26,3 +26,19 @@ thead th { color: var(--accent); }
 .site-footer { color: var(--muted); font-size: .875rem; }
 .site-footer p { margin: 0; }
 @media (max-width: 680px) { .brand img { width: 142px; } .card { padding: 18px; } th, td { padding: 8px; } }
+
+/* Interactive controls */
+.theme-toggle { flex-shrink: 0; background: var(--panel); color: var(--text); border-color: var(--line); padding: 8px 12px; }
+.nav-list a.js-nav-hover { background: var(--accent); color: var(--bg); }
+.light-theme .hero { background: linear-gradient(125deg,#E8F0D8,#F8FAFC); }
+#more-text { margin-top: 16px; }
+.js-note { color: var(--muted); font-size: .9rem; border-top: 1px solid var(--line); padding-top: 12px; }
+#contact-form.js-validation .field-error { display: none; }
+#contact-form.js-validation .field-error.is-visible { display: block; }
+#contact-form.js-validation input, #contact-form.js-validation textarea { border-color: #64748B; }
+#contact-form.js-validation .is-invalid { border-color: var(--error); outline: 1px solid var(--error); }
+.form-result, .budget-result { padding: 12px; border: 1px solid var(--accent); border-radius: 8px; color: var(--accent); overflow-wrap: anywhere; }
+.form-result.is-error { color: var(--error); border-color: var(--error); }
+.font-status { position: fixed; bottom: 20px; right: 20px; max-width: calc(100% - 40px); z-index: 20; background: var(--panel); color: var(--text); border: 1px solid var(--accent); border-radius: 10px; padding: 10px 16px; }
+@media (max-width: 900px) { .site-header .container { flex-wrap: wrap; padding-block: 10px; gap: 10px; } }
+@media (max-width: 680px) { .theme-toggle { font-size: .78rem; min-height: 36px; } .site-header .container { justify-content: space-between; } }

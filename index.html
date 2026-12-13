@@ -7,6 +7,7 @@
   <title>Головна | Rankora</title>
   <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/style.css">
+  <script src="./js/main.js" defer></script>
 </head>
 <body>
   <header class="site-header">
@@ -32,6 +33,7 @@
         </ul>
       </nav>
       </details>
+      <button class="theme-toggle" type="button" id="theme-toggle" aria-pressed="false" hidden>Світла тема</button>
     </div>
   </header>
   <main class="container" id="main-content">
@@ -70,11 +72,16 @@
       <ul><li>Спеціалізація на SEO та Link Building.</li><li>Прозорий план робіт та зрозумілі показники.</li><li>Індивідуальний підхід до кожного бізнесу.</li></ul>
       <p><a href="cases.html">Переглянути приклади кейсів →</a></p>
     </section>
+    <section class="card" id="more-section">
+      <h2>Як ми працюємо</h2>
+      <button type="button" id="more-toggle" aria-controls="more-text" aria-expanded="false">Показати більше</button>
+      <div id="more-text" hidden><p>Спочатку аналізуємо сайт, конкурентів і пошуковий попит. Потім формуємо план SEO-робіт, підбираємо релевантні майданчики для Link Building та відстежуємо зміни органічної видимості.</p></div>
+    </section>
   </main>
   <footer class="site-footer">
     <div class="container">
       <p>© 2026 Rankora — SEO &amp; Digital Marketing Agency.</p>
-      <p>Навчальний вебпроєкт · <a href="contacts.html">Контакти</a></p>
+      <p>Навчальний вебпроєкт · <a href="contacts.html">Контакти</a> · <span id="current-date"></span></p>
     </div>
   </footer>
 </body>
